@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mehran University — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <!-- header -->
+  <header class="nav">
+    <div class="brand">
+      <img src="/mylogo.jpg" alt="Mehran University Logo">
+      <h1>Mehran University of Engineering & Technology</h1>
+    </div>
+    <nav class="navlinks">
+      <a href="/home.html">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/departments.html">Departments</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h2  class="fade-slide">Welcome to <span>Mehran University</span></h2>
+        <p class="fade-slide delay">Leading engineering university in Pakistan dedicated to innovation, research, and excellence in education.</p>
+        <div class="cta">
+          <a href="admissions.html" class="btn primary">Apply Now</a>
+          <a href="programs.html" class="btn secondary">Explore Programs</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="/myphoto.jpg" alt="MUET Campus">
+      </div>
+    </section>
+
+    <section class="overview">
+      <h3>Why Choose MUET?</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>Top Ranked</h4>
+          <p>Among Pakistan’s top engineering universities with international collaborations.</p>
+        </div>
+        <div class="card">
+          <h4>Research Driven</h4>
+          <p>Dedicated to groundbreaking research in sustainable technologies.</p>
+        </div>
+        <div class="card">
+          <h4>Student Life</h4>
+          <p>Vibrant campus environment with active societies and cultural events.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- intro-section -->
+
+  <section class="intro">
+    <div class="intro-container">
+        <div class="intro-content">
+            <h1 id="inrto1">Inauguration of Artificial Intelligence Laboratory</h1><br><br>
+            <p id="intro2">
+                Mehran University of Engineering & Technology, Jamshoro, in collaboration with MUET Alumni - North America Chapter, has established a state-of-the-art Artificial Intelligence Laboratory at Department of Computer System Engineering, MUET, Jamshoro. <br><br>The lab was inaugurated by Prof. Dr. Tauha Hussain Ali, Vice Chancellor MUET, Engr. Tufail Memon, President MUAA, and Prof. Dr. Mohammad Aslam Uqaili, former Vice Chancellor, alumni and students. 
+            </p>
+        </div>
+
+        <div class="content-img"></div>
+    </div>
+  </section>
+
+    <section class="video-content">
+    <div class="content-container">
+        <div class="scrip-content">
+            <h1 id="scrip1">MUET Celebrates Pakistan’s 78th Independence Day</h1><br><br>
+            <p id="scrip2">
+                Mehran University of Engineering & Technology (MUET), Jamshoro, commemorated Pakistan’s 78th Independence Day with a vibrant 14-day celebration (1–14 August 2025) under the banner of “Marka-e-Haq” and in tribute to the historic Operation Bunyan-Um-Marsoos.<br><br><br>
+                The celebrations reflected MUET’s commitment to honoring the sacrifices of the nation’s heroes, engaging youth in patriotism, and promoting values of unity, sustainability, and community service. Over two weeks, the university hosted a series of impactful events that brought together students, faculty, staff, and distinguished guests. 
+            </p>
+        </div>
+
+       <iframe width="560" height="530" src="https://www.youtube.com/embed/zh0oEZ7LGZU?si=ChSKlDbKIQ6t80LH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Mehran University of Engineering & Technology, Jamshoro</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
